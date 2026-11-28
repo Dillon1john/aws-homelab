@@ -55,4 +55,13 @@ After installing, I select the option to add new PC and then input the username 
 I have now successfully connected to the Windows VM through the RDP client
 
 
+### 5. Install Active Directory and DNS
+
+**Install the Active Directory role** 
+`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+
+- `Install-WindowsFeature`: adds a role to Windows Server
+- `AD-Domain-Services`: the Active Directory Domain Services role
+- `-IncludeManagementTools`: installs the admin tools (Active Directory Users and Computers, PowerShell AD commands)
+
   
