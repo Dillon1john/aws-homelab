@@ -81,5 +81,12 @@ I created a DSRM (recovery) password when prompted and sorted it privately. The 
  <img width="960" height="540" alt="Screenshot 2026-11-28 at 12 27 50 PM" src="https://github.com/user-attachments/assets/692a11e2-aea4-4fb6-85d9-ec28fe8d914d" />
 
 
+## Troubleshooting Log
+
+| Problem | Cause | Fix |
+| Could not connect to Windows VM \n after pausing EC2 servers | Public IP for bastion server changes every restart| Changed the public IP in shell command \n to match newly changed IP|
+| | | |
+
+
 
   
