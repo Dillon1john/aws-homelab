@@ -65,4 +65,19 @@ I have now successfully connected to the Windows VM through the RDP client
 - `AD-Domain-Services`: the Active Directory Domain Services role
 - `-IncludeManagementTools`: installs the admin tools (Active Directory Users and Computers, PowerShell AD commands)
 
+**Create the domain and promote the server to a domain controller**
+
+ <img width="949" height="54" alt="Screenshot 2026-11-10 at 12 16 10 AM" src="https://github.com/user-attachments/assets/6686aa2f-bfe4-41b5-8bad-fbe5379acaf5" />
+
+ -`Install-ADDSForest`: creates a new forest and domain and makes this server its domain controller
+ - `-DomainName`: the domain's DNS name (`homelab.local`)
+ - `-DomainNetbiosName`: the short login name (`HOMELAB`)
+ - `InstallDns`: installs DNS, which AD needs to locate domain controllers
+
+I created a DSRM (recovery) password when prompted and sorted it privately. The server rebooted automatically, and I logged back in as `HOMELAB\Administrator`
+
+**Verification:** `Get-ADDomain` confirmed the domain `homelab.local`.
+
+
+
   
