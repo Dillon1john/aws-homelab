@@ -76,7 +76,9 @@ I have now successfully connected to the Windows VM through the RDP client
 
 I created a DSRM (recovery) password when prompted and sorted it privately. The server rebooted automatically, and I logged back in as `HOMELAB\Administrator`
 
+
 **Verification:** `Get-ADDomain` confirmed the domain `homelab.local`.
+ <img width="960" height="540" alt="Screenshot 2026-11-28 at 12 27 50 PM" src="https://github.com/user-attachments/assets/692a11e2-aea4-4fb6-85d9-ec28fe8d914d" />
 
 
 
