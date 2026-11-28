@@ -59,7 +59,7 @@ I have now successfully connected to the Windows VM through the RDP client
 
 **Install the Active Directory role** 
 
-`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
+<img width="779" height="32" alt="Screenshot 2026-11-10 at 12 11 13 AM" src="https://github.com/user-attachments/assets/afc3c9b8-ad93-496e-9811-d0295247c842" />
 
 - `Install-WindowsFeature`: adds a role to Windows Server
 - `AD-Domain-Services`: the Active Directory Domain Services role
