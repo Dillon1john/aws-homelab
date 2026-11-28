@@ -58,6 +58,7 @@ I have now successfully connected to the Windows VM through the RDP client
 ### 5. Install Active Directory and DNS
 
 **Install the Active Directory role** 
+
 `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools`
 
 - `Install-WindowsFeature`: adds a role to Windows Server
