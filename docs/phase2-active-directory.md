@@ -84,8 +84,9 @@ I created a DSRM (recovery) password when prompted and sorted it privately. The 
 ## Troubleshooting Log
 
 | Problem | Cause | Fix |
-| Could not connect to Windows VM \n after pausing EC2 servers | Public IP for bastion server changes every restart| Changed the public IP in shell command \n to match newly changed IP|
-| | | |
+| ------ | ------ | ---- |
+| Could not connect to Windows VM after pausing EC2 servers | Public IP for bastion server changes every restart| Changed the public IP in shell command to match newly changed IP|
+
 
 
 
