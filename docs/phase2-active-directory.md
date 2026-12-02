@@ -101,6 +101,25 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 - `-GroupScope Global`: Sets the Group Scope as global. This holds users in it's own domain and grants permission to access outside domains.
 - `-Path "OU=Lab Users,DC=homelab,DC=local"`: Places the group inside the Lab Users Organizational Unit.
 
+**Store Passwords Securely**
+<img width="614" height="23" alt="Screenshot 2026-11-10 at 1 41 54 AM" src="https://github.com/user-attachments/assets/9b499a94-031e-425e-b196-303e4014ab10" />
+
+- `$pw`: A variable that holds the password for the next command.
+- `Read-Host`: Prompts to type a value
+- `-AsSecureString`: Hides the characters typed as stores them encrypted in memory in order to prevent public viewing or access.
+
+**Create the User**
+<img width="1266" height="40" alt="Screenshot 2026-11-10 at 1 47 19 AM" src="https://github.com/user-attachments/assets/7a07048b-55eb-4367-86f4-bdb8fb233f49" />
+- `New-ADUser`:Creates a user account
+- `-Name"Test User"`: The display name shown in AD
+- `-SamAccountName "tuser"`: The login name (the user in as HOMELAB\tuser).
+- `-AccountPassword $pw`: Sets the password from the variable above.
+- `Enabled $true`: Turns the account on. (Accounts are disabled by default)
+- `-Path "OU=Lab Users,DC=homelab,DC=local"`: Puts the user in the Lab Users OU.
+
+
+
+
 
 ## Troubleshooting Log
 
