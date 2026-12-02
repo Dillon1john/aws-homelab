@@ -28,7 +28,7 @@
 - Linux administration: package updates, Nginx, SSH hardening
 - Cloud cost management: budgets, alerts, stopping unused resources
 
-**Phase 2 (in progress)**
+**Phase 2**
 - Windows Server 2022 on EC2
 - Active Directory Domain Services and DNS
 - RDP over an SSH tunnel through the bastion
