@@ -81,6 +81,18 @@ I created a DSRM (recovery) password when prompted and sorted it privately. The 
  <img width="960" height="540" alt="Screenshot 2026-11-28 at 12 27 50 PM" src="https://github.com/user-attachments/assets/692a11e2-aea4-4fb6-85d9-ec28fe8d914d" />
 
 
+### 6. Build the directory
+
+**Create an Organizational Unit**
+<img width="800" height="36" alt="Screenshot 2026-11-10 at 1 22 57 AM" src="https://github.com/user-attachments/assets/9d79bcbe-37bb-481c-963a-65f7d03b96f7" />
+
+
+- `New-ADOrganizationalUnit`: Creates an Organizational Unit, a folder inside the AD that holds, users groups and computers.
+- `-Name "Lab Users"`: The Organizational Unit's name.
+- `-Path "DC=homelab, DC=local"`: Location to create Organizational Unit, top level of the domain.
+
+
+
 ## Troubleshooting Log
 
 | Problem | Cause | Fix |
