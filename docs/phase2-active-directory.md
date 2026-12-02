@@ -83,6 +83,8 @@ I created a DSRM (recovery) password when prompted and sorted it privately. The 
 
 ### 6. Build the directory
 
+Created an OU (Organizational Unit), a security group, and a user, then placed the user in the group.
+
 **Create an Organizational Unit**
 <img width="800" height="36" alt="Screenshot 2026-11-10 at 1 22 57 AM" src="https://github.com/user-attachments/assets/9d79bcbe-37bb-481c-963a-65f7d03b96f7" />
 
@@ -91,6 +93,13 @@ I created a DSRM (recovery) password when prompted and sorted it privately. The 
 - `-Name "Lab Users"`: The Organizational Unit's name.
 - `-Path "DC=homelab, DC=local"`: Location to create Organizational Unit, top level of the domain.
 
+**Create Security Group**
+<img width="955" height="31" alt="Screenshot 2026-11-10 at 1 35 45 AM" src="https://github.com/user-attachments/assets/286edf04-9ec9-4060-91bd-79cba7975a31" />
+
+- `New-ADGroup`: Creates Security Group
+- `-Name "Helpdesk"`: Sets the group name.
+- `-GroupScope Global`: Sets the Group Scope as global. This holds holds users in it's own domain and grants permission to access outside domains.
+- `-Path "OU=Lab Users,DC=homelab,DC=local"`: Places the group inside the Lab Users Organizational Unit.
 
 
 ## Troubleshooting Log
