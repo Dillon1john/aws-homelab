@@ -118,6 +118,12 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 - `Enabled $true`: Turns the account on. (Accounts are disabled by default)
 - `-Path "OU=Lab Users,DC=homelab,DC=local"`: Puts the user in the Lab Users OU.
 
+**Add User to the Group**
+<img width="825" height="25" alt="Screenshot 2026-11-10 at 1 48 56 AM" src="https://github.com/user-attachments/assets/96c55776-b4dc-4df2-83df-69fb442ac0fa" />
+- `Add-ADGroupMember`: Adds one or more members to a group.
+- `-Identity "Helpdesk`: The group to add them to.
+- `Members "tuser"`: The user, identified by their login name.
+
 
 
 
