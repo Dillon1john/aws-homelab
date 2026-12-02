@@ -102,6 +102,7 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 - `-Path "OU=Lab Users,DC=homelab,DC=local"`: Places the group inside the Lab Users Organizational Unit.
 
 **Store Passwords Securely**
+
 <img width="614" height="23" alt="Screenshot 2026-11-10 at 1 41 54 AM" src="https://github.com/user-attachments/assets/9b499a94-031e-425e-b196-303e4014ab10" />
 
 - `$pw`: A variable that holds the password for the next command.
