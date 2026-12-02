@@ -98,7 +98,7 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 
 - `New-ADGroup`: Creates Security Group
 - `-Name "Helpdesk"`: Sets the group name.
-- `-GroupScope Global`: Sets the Group Scope as global. This holds holds users in it's own domain and grants permission to access outside domains.
+- `-GroupScope Global`: Sets the Group Scope as global. This holds users in it's own domain and grants permission to access outside domains.
 - `-Path "OU=Lab Users,DC=homelab,DC=local"`: Places the group inside the Lab Users Organizational Unit.
 
 
