@@ -126,6 +126,12 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 - `Members "tuser"`: The user, identified by their login name.
 
 
+### 7. Service Desk Practice Tasks
+
+- [ ] Reset a password and unlock an account
+- [ ] Disable and re-enable an account
+- [ ] Move a user between Organizational Units
+- [ ] Add and remove a user from a group
 
 
 
