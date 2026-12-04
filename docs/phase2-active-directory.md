@@ -128,7 +128,7 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 
 ### 7. Service Desk Practice Tasks
 
-- [ ] Reset a password and unlock an account
+- [X] Reset a password and unlock an account
 - [ ] Disable and re-enable an account
 - [ ] Move a user between Organizational Units
 - [ ] Add and remove a user from a group
@@ -142,13 +142,22 @@ After locating the Active Directory in Administrative Tools, I navigate into hom
 
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 50 27 AM" src="https://github.com/user-attachments/assets/39926b8c-26c7-4b51-8890-283b4ed66e63" />
 
-I then right click on "Test Users" which is the user I made previously. This displays multiple option including "Reset Password" which is what I need to click on in order to being the password reset process.
+I then right click on "Test User" which is the user I made previously. This displays multiple option including "Reset Password" which is what I need to click on in order to being the password reset process.
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 50 45 AM" src="https://github.com/user-attachments/assets/fae25c7c-2717-41c9-adf0-61c776984ee1" />
 
 After clicking on "Reset Password" a prompt appears that allows me to input new password and confirm new password. In addition to this, there are two selectable options with the first being an option to make the user with changed password have to input a new password when logging in after the initial change. This option makes the password I put for the user a temporary password. The second option is to lock or unlock the users account through the domain controller
 
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 51 38 AM" src="https://github.com/user-attachments/assets/2babaa77-aecf-4063-a557-7fea820ad932" />
 
+The password is then changed with a prompt confirming.
+<img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 09 AM" src="https://github.com/user-attachments/assets/6482e607-b290-4ec4-9388-1ffefc5d8476" />
+
+
+**Disabling and Re-enabling the User**
+
+For this next service desk task I remain in the same User section as I was in previously for changing the password. I then right click the Test User and there is an option for "Disable Account".
+
+<img width="960" height="540" alt="Screenshot 2026-11-10 at 1 54 11 AM" src="https://github.com/user-attachments/assets/cb65263e-d0a1-4d02-a7da-29e293005a3d" />
 
 
 
