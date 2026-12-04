@@ -139,10 +139,15 @@ First, I navigate to Administrative Tools through the Control Panel and locate "
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 50 02 AM" src="https://github.com/user-attachments/assets/2b20967b-16ac-4574-960b-3441e8ac8b07" />
 
 After locating the Active Directory in Administrative Tools, I navigate into homelab.local (the active directory) and then open the "Lab Users" folder.
+
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 50 27 AM" src="https://github.com/user-attachments/assets/39926b8c-26c7-4b51-8890-283b4ed66e63" />
 
 I then right click on "Test Users" which is the user I made previously. This displays multiple option including "Reset Password" which is what I need to click on in order to being the password reset process.
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 50 45 AM" src="https://github.com/user-attachments/assets/fae25c7c-2717-41c9-adf0-61c776984ee1" />
+
+After clicking on "Reset Password" a prompt appears that allows me to input new password and confirm new password. In addition to this, there are two selectable options with the first being an option to make the user with changed password have to input a new password when logging in after the initial change. This option makes the password I put for the user a temporary password. The second option is to lock or unlock the users account through the domain controller
+
+<img width="960" height="540" alt="Screenshot 2026-11-10 at 1 51 38 AM" src="https://github.com/user-attachments/assets/2babaa77-aecf-4063-a557-7fea820ad932" />
 
 
 
