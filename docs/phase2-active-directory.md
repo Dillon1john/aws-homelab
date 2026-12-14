@@ -129,7 +129,7 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 ### 7. Service Desk Practice Tasks
 
 - [X] Reset a password and unlock an account
-- [ ] Disable and re-enable an account
+- [X] Disable and re-enable an account
 - [ ] Move a user between Organizational Units
 - [ ] Add and remove a user from a group
 
@@ -162,6 +162,16 @@ For this next service desk task I remain in the same User section as I was in pr
 After clicking "Disable Account" a prompt appears confirming that the account is disabled.
 
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 51 AM" src="https://github.com/user-attachments/assets/c4854f79-b2df-42be-bb94-83373c308013" />
+
+The process for re-enabling the user is very similar to the process for disabling. In order to complete this process, I right click on the User to have the options appear.
+
+
+<img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 59 AM" src="https://github.com/user-attachments/assets/fe0e1d82-e1c1-4bb9-a12c-57485e509531" />
+
+After clicking on "Enable Account" A pop up appears confirming that the account has been enabled. 
+
+<img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 59 AM" src="https://github.com/user-attachments/assets/30a73689-83a3-4973-b629-ada596b8405d" />
+
 
 
 
