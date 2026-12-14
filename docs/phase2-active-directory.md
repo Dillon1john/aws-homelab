@@ -159,7 +159,7 @@ For this next service desk task I remain in the same User section as I was in pr
 
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 54 11 AM" src="https://github.com/user-attachments/assets/cb65263e-d0a1-4d02-a7da-29e293005a3d" />
 
-After clicking "Disable Account" a prompt appears confirming that the account is disabled.
+After clicking "Disable Account", a prompt appears confirming that the account is disabled.
 
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 51 AM" src="https://github.com/user-attachments/assets/c4854f79-b2df-42be-bb94-83373c308013" />
 
@@ -168,7 +168,7 @@ The process for re-enabling the user is very similar to the process for disablin
 
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 59 AM" src="https://github.com/user-attachments/assets/fe0e1d82-e1c1-4bb9-a12c-57485e509531" />
 
-After clicking on "Enable Account" A pop up appears confirming that the account has been enabled. 
+After clicking on "Enable Account", A prompt appears confirming that the account has been enabled. 
 
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 59 AM" src="https://github.com/user-attachments/assets/30a73689-83a3-4973-b629-ada596b8405d" />
 
