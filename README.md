@@ -42,7 +42,7 @@ Before building anything, I set up a $10 monthly budget with an email alert. Thi
 
 
 ## Next Steps
-- [ ] Add Active Directory, DNS, and DHCP on Windows Server
+- [X] Add Active Directory, DNS, and DHCP on Windows Server
 - [ ] Add monitoring with Grafana or Zabbix
 - [ ] Automate start/stop of instances with a Python (boto3) script
 - [ ] Rebuild the VPC with Terraform
