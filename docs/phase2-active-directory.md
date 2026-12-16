@@ -131,9 +131,9 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 - [X] Reset a password and unlock an account
 - [X] Disable and re-enable an account
 - [X] Move a user between Organizational Units
-- [ ] Add and remove a user from a group
+- [X] Add and remove a user from a group
 
-✅#### **Reseting Password and Unlocking User Account**
+✅**Reseting Password and Unlocking User Account**
 
 First, I navigate to Administrative Tools through the Control Panel and locate "Active Directory Users and Computers".
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 50 02 AM" src="https://github.com/user-attachments/assets/2b20967b-16ac-4574-960b-3441e8ac8b07" />
@@ -195,11 +195,36 @@ The user is now located in IT Staff OU
 
 -------------------------------------------------------------------------------------------------
 
+✅**Removing and Adding User From a Group**
+I navigate to my test user currently located in IT Staff OU and double click on it to have the user's properties menu appear. 
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 32 28 PM" src="https://github.com/user-attachments/assets/f4d36c29-66df-49b0-927b-0ee5eacbac98" />
+
+I then click on the "Member of" tab where i can find which groups this user is associated with. 
+
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 32 50 PM" src="https://github.com/user-attachments/assets/f90ceb0b-93f3-41fb-8bac-07f6f65ccfd2" />
+
+I highlight the group "Helpdesk" and then select the remove button located below the group listing.
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 33 17 PM" src="https://github.com/user-attachments/assets/ef958193-0642-4316-8b53-34e7787e3144" />
+
+ A prompt then appears confirming the removal of user from group. I select "yes".
+ <img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 33 26 PM" src="https://github.com/user-attachments/assets/0a8fcc84-dfc2-40c3-8047-e319508598e8" />
+
+Helpdesk is no longer listed. I click on "Apply" to have the changes set.
+ <img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 33 33 PM" src="https://github.com/user-attachments/assets/12a069ad-d7b1-405a-a397-61cab83e9949" />
+
+
+ In order to Add the user back to the Helpdesk group, I select the "add" button located under the "member of" listing. A window box then appears with the title "Select Groups". There are three options: select object type, group location, and name of group. I then manually type in the target group "Helpdesk" in the box for name of group which is an existing group. 
+ <img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 34 13 PM" src="https://github.com/user-attachments/assets/d9895ecd-a4ee-4a73-aea4-4f0a8570aeb6" />
+
+ I then press enter and click on "Apply" to set the changes.
+ 
+ <img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 34 29 PM" src="https://github.com/user-attachments/assets/ceb0f88d-ab57-427e-b7bd-a9eda17e3a2c" />
 
 
 
 
 
+-------------------------------------------------------------------------------------------------
 
 
 
