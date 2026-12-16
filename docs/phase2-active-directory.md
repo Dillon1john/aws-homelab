@@ -130,7 +130,7 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 
 - [X] Reset a password and unlock an account
 - [X] Disable and re-enable an account
-- [ ] Move a user between Organizational Units
+- [X] Move a user between Organizational Units
 - [ ] Add and remove a user from a group
 
 **Reseting Password and Unlocking User Account**
@@ -171,6 +171,31 @@ The process for re-enabling the user is very similar to the process for disablin
 After clicking on "Enable Account", A prompt appears confirming that the account has been enabled. 
 
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 59 AM" src="https://github.com/user-attachments/assets/30a73689-83a3-4973-b629-ada596b8405d" />
+
+
+**Moving a User Between Organizational Units**
+
+The first step is to open Active Directory Users and Computers located in Windows Administrative tools. After opening, I right-click on homelab.local and hover over "New" to select the option "Organizational Unit" performing this action creates a new group that i can assign users to. 
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 29 30 PM" src="https://github.com/user-attachments/assets/87b8391b-6a3d-4c04-bebe-b2a7c1b75408" />
+
+After selecting the option to make the new organizational Unit, a pop up appears prompting me to name the OU and select if i want to protect it from accidental deletion.
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 29 51 PM" src="https://github.com/user-attachments/assets/4bd95477-af1a-429e-8d47-94e54c6c1007" />
+
+The new OU is then shown within homelab.local.
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 30 03 PM" src="https://github.com/user-attachments/assets/9c9802a6-cfdd-4cc2-b1ad-25f58889533f" />
+
+I then navigate to the Lab Users OU where I stored my test user. I right-click on the user and select the option "Move"
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 30 37 PM" src="https://github.com/user-attachments/assets/a52ff4d6-3d47-42c6-835c-30911b5f787b" />
+
+A pop up then appears showing the different containers that I can move the User to. I highlight the OU I recently created, IT Staff, and then select ok.
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 30 47 PM" src="https://github.com/user-attachments/assets/a1015f9d-cc8d-4bd2-9303-7f70b50c0e64" />
+
+The user is now located in IT Staff OU 
+<img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 30 58 PM" src="https://github.com/user-attachments/assets/178f5af3-90f4-4e01-a780-7ef1427fa50e" />
+
+
+
+
 
 
 
