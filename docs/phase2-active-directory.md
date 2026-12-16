@@ -222,8 +222,6 @@ Helpdesk is no longer listed. I click on "Apply" to have the changes set.
 
 
 
-
-
 -------------------------------------------------------------------------------------------------
 
 
@@ -235,7 +233,18 @@ Helpdesk is no longer listed. I click on "Apply" to have the changes set.
 | ------ | ------ | ---- |
 | Could not connect to Windows VM after pausing and restarting EC2 servers | Public IP for bastion server changes every restart| Changed the public IP in shell command to match newly changed IP|
 
+-------------------------------------------------------------------------------------------------
 
+## Lessons Learned
 
-
+- **Key pairs have to match the instance.** A `.pem` file only works for instances launched with that exact key pair, and AWS can't swap the key on a running instance. I now check "Key pair assigned at launch" first when I get "Permission denied (publickey)."
+- **`-i` doesn't carry over to the jump host.** With `ssh -J`, the `-i` option only applies to the final server. The bastion hop used an old key from my SSH agent, and running `ssh-add` on the correct key fixed it.
+- **Test each hop separately.** Connecting to the bastion on its own before trying the full jump command is now my first debugging step.
+- **RDP can be tunneled through SSH.** My domain controller has no public IP, so I used `-L 3389:DC_PRIVATE_IP:3389` through the bastion instead of opening RDP to the internet.
+- **Stopping instances changes more than the bill.** I'm not charged instance hours while stopped, only for the disks, but the bastion's public IP changes on every restart and I have to update my commands. Private IPs stay the same.
+- **Windows costs more, so I manage it carefully.** I stop `dc01` after every session and check billing weekly, so my $10 budget alert is a backup and not my main safeguard.
+- **Active Directory and DNS depend on each other.** AD uses DNS to find domain controllers, so `Install-ADDSForest -InstallDns` sets them up together.
+- **DHCP works differently in AWS.** AWS handles DHCP for the whole VPC, so instead of running my own server I'd use a DHCP option set to point instances at my domain controller for DNS.
+- **Structure makes the directory manageable.** OUs keep accounts organized and groups let me manage access by role, which made moving users and changing group membership straightforward.
+- **Read errors closely.** A stray character on the end of an IP gave me a "could not resolve hostname" error, and checking the command carefully saved time.
   
