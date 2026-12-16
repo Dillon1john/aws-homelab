@@ -133,7 +133,7 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 - [X] Move a user between Organizational Units
 - [ ] Add and remove a user from a group
 
-#### **Reseting Password and Unlocking User Account**
+✅#### **Reseting Password and Unlocking User Account**
 
 First, I navigate to Administrative Tools through the Control Panel and locate "Active Directory Users and Computers".
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 50 02 AM" src="https://github.com/user-attachments/assets/2b20967b-16ac-4574-960b-3441e8ac8b07" />
@@ -152,8 +152,8 @@ After clicking on "Reset Password" a prompt appears that allows me to input new 
 The password is then changed with a prompt confirming.
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 09 AM" src="https://github.com/user-attachments/assets/6482e607-b290-4ec4-9388-1ffefc5d8476" />
 
-
-**Disabling and Re-enabling the User**
+-------------------------------------------------------------------------------------------------
+✅**Disabling and Re-enabling the User**
 
 For this next service desk task I remain in the same User section as I was in previously for changing the password. I then right click the Test User and there is an option for "Disable Account".
 
@@ -173,7 +173,7 @@ After clicking on "Enable Account", A prompt appears confirming that the account
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 53 59 AM" src="https://github.com/user-attachments/assets/30a73689-83a3-4973-b629-ada596b8405d" />
 
 
-**Moving a User Between Organizational Units**
+✅**Moving a User Between Organizational Units**
 
 The first step is to open Active Directory Users and Computers located in Windows Administrative tools. After opening, I right-click on homelab.local and hover over "New" to select the option "Organizational Unit" performing this action creates a new group that i can assign users to. 
 <img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 29 30 PM" src="https://github.com/user-attachments/assets/87b8391b-6a3d-4c04-bebe-b2a7c1b75408" />
@@ -193,7 +193,7 @@ A pop up then appears showing the different containers that I can move the User 
 The user is now located in IT Staff OU 
 <img width="1920" height="1080" alt="Screenshot 2026-12-15 at 7 30 58 PM" src="https://github.com/user-attachments/assets/178f5af3-90f4-4e01-a780-7ef1427fa50e" />
 
-
+-------------------------------------------------------------------------------------------------
 
 
 
