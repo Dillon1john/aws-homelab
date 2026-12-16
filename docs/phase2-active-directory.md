@@ -133,7 +133,7 @@ Created an OU (Organizational Unit), a security group, and a user, then placed t
 - [X] Move a user between Organizational Units
 - [ ] Add and remove a user from a group
 
-**Reseting Password and Unlocking User Account**
+#### **Reseting Password and Unlocking User Account**
 
 First, I navigate to Administrative Tools through the Control Panel and locate "Active Directory Users and Computers".
 <img width="960" height="540" alt="Screenshot 2026-11-10 at 1 50 02 AM" src="https://github.com/user-attachments/assets/2b20967b-16ac-4574-960b-3441e8ac8b07" />
